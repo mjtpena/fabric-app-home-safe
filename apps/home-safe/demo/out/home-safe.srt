@@ -1,0 +1,103 @@
+1
+00:00:03,206 --> 00:00:07,226
+The winter gala just wrapped, and everyone needs a safe way home.
+
+2
+00:00:08,247 --> 00:00:11,082
+Home Safe turns a static shuttle sign-up
+
+3
+00:00:11,082 --> 00:00:13,987
+sheet into a live polar dispatch compass.
+
+4
+00:00:14,788 --> 00:00:18,868
+Three lantern spokes radiate from the venue doorway
+
+5
+00:00:18,868 --> 00:00:21,668
+across 15, 30, and 45 minute rings.
+
+6
+00:00:22,474 --> 00:00:24,741
+Each zone sits at its real travel time,
+
+7
+00:00:24,741 --> 00:00:27,414
+with waiting riders clustered around the stop.
+
+8
+00:00:28,215 --> 00:00:30,511
+Amber arcs on the west side show taxi
+
+9
+00:00:30,511 --> 00:00:33,675
+vouchers branching off where shuttles cannot serve.
+
+10
+00:00:34,484 --> 00:00:36,431
+Switch to the Trip load lens to
+
+11
+00:00:36,431 --> 00:00:39,634
+spot shuttles running over ninety percent capacity.
+
+12
+00:00:40,442 --> 00:00:43,368
+Switch to Vouchers to inspect who is covered
+
+13
+00:00:43,368 --> 00:00:45,762
+by the budget and who is waitlisted.
+
+14
+00:00:46,567 --> 00:00:52,027
+In the Today panel, overdue riders past the thirty-minute grace period surface first.
+
+15
+00:00:52,833 --> 00:00:57,703
+Focusing an overdue rider highlights their station pulsing amber on the compass.
+
+16
+00:00:58,506 --> 00:01:01,311
+Use View as Rider to see the stripped-down
+
+17
+00:01:01,311 --> 00:01:03,716
+view each guest gets on their phone.
+
+18
+00:01:04,529 --> 00:01:06,840
+Riders see only their own stop, their
+
+19
+00:01:06,840 --> 00:01:10,089
+assigned shuttle, and a one-tap confirmation button.
+
+20
+00:01:10,890 --> 00:01:14,483
+In the Taxi rank, vouchers are ranked after-midnight
+
+21
+00:01:14,483 --> 00:01:17,800
+first, then solo riders and accessibility notes.
+
+22
+00:01:18,603 --> 00:01:22,053
+Spend never exceeds the budget, and the shortfall is
+
+23
+00:01:22,053 --> 00:01:24,973
+shown in dollars right next to the waitlist.
+
+24
+00:01:25,774 --> 00:01:29,015
+On Text me when home, dispatchers can chase
+
+25
+00:01:29,015 --> 00:01:32,784
+overdue riders and clear confirmations in one tap.
+
+26
+00:01:33,589 --> 00:01:38,769
+Every guest accounted for, every shuttle within forty-five minutes, and every dollar tracked.
